@@ -1,0 +1,129 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    background-image: url(./images/boliviainteligente-oUg80_20hdM-unsplash.jpg);
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+
+.nav-bar-1 {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    width: 100%;
+    padding: 0px 15%;
+    background-color: #fff;
+
+}
+
+header {
+    display: flex;
+    width: 100%;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+header #carouselExampleIndicators {
+    width: 70%;
+    margin-bottom: 30px;
+}
+
+
+.descripation {
+    color: #000000;
+    padding: 30px;
+}
+
+.descripation div {
+    background-color: #e1e1e1;
+    padding: 25px 6%;
+    border-radius: 10px;
+}
+
+.descripation h1 {
+    font-weight: bold;
+    font-size: 30px;
+}
+
+.descripation {
+    font-size: 18px;
+    width: 70%;
+}
+
+.swiper {
+    width: 70%;
+    padding-top: 50px;
+    padding-bottom: 50px;
+    margin-bottom: 100px;
+}
+
+.swiper-slide {
+    background-position: center;
+    background-size: cover;
+    width: 290px;
+    height: 350px;
+    text-align: center;
+}
+
+.swiper-slide img {
+    display: block;
+    width: 100%;
+}
+
+footer {
+    background-color: #1a1a1a;
+    color: #fff;
+    width: 100%;
+    text-align: center;
+    height: 40px;
+    padding: 6px;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+    font-size: 15px;
+    font-weight: bold;
+}
+
+
+@media screen and (max-width: 1100px) {
+    .nav-bar-1 {
+        padding: 0px 10%;
+    }
+
+    header #carouselExampleIndicators {
+        width: 80%;
+        margin-bottom: 30px;
+    }
+
+    .descripation {
+        font-size: 18px;
+        width: 90%;
+    }
+
+    .swiper {
+        width: 80%;
+        padding-top: 50px;
+        padding-bottom: 50px;
+        margin-bottom: 50px;
+    }
+
+    .descripation h1 {
+        font-weight: bold;
+        font-size: 23px;
+    }
+
+    .descripation {
+        font-size: 14px;
+        width: 80%;
+    }
+}

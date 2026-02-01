@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task - Bootstrap</title>
+    <link rel="stylesheet" href="./style.css">
+    <!-- Link Swiper's CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css" />
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+</head>
+
+<body>
+    <div class="nav-bar-1">
+        <nav class="navbar navbar-expand-lg navbar-light bg-light">
+            <a class="navbar-brand ms-lg-auto" href="#">Navbar</a>
+            <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav"
+                aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto ms-lg-auto">
+                    <li class="nav-item active">
+                        <a class="nav-link" href="#">Home <span class="sr-only">(current)</span></a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Features</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Pricing</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Disabled</a>
+                    </li>
+                </ul>
+            </div>
+        </nav>
+    </div>
+
+    <header>
+
+
+        <div id="carouselExampleIndicators" class="carousel slide">
+            <div class="carousel-indicators">
+                <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" class="active"
+                    aria-current="true" aria-label="Slide 1"></button>
+                <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1"
+                    aria-label="Slide 2"></button>
+                <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2"
+                    aria-label="Slide 3"></button>
+            </div>
+            <div class="carousel-inner">
+                <div class="carousel-item active">
+                    <img src="./images/download (2).jpg" class="d-block w-100" alt="...">
+                </div>
+                <div class="carousel-item">
+                    <img src="./images/download (2).jpg" class="d-block w-100" alt="...">
+                </div>
+                <div class="carousel-item">
+                    <img src="./images/download (2).jpg" class="d-block w-100" alt="...">
+                </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators"
+                data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Previous</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators"
+                data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Next</span>
+            </button>
+        </div>
+    </header>
+
+
+    <section class="descripation">
+        <div>
+            <h1> Lorem ipsum dolor sit</h1>
+            <br>
+            <p>
+                &nbsp;&nbsp;&nbsp; Lorem ipsum dolor sit amet consectetur adipisicing elit. Facere saepe aliquid beatae
+                quis dolorem
+                architecto repudiandae praesentium dolore quam non, veritatis amet itaque, quo corrupti dignissimos
+                neque eos obcaecati? Eum?
+                Laboriosam exercitationem numquam eos dolor totam unde velit odio eaque nobis cupiditate neque, fugit
+                quidem placeat sint, architecto in, atque temporibus? Doloremque esse quasi vero blanditiis mollitia,
+                fuga voluptatibus velit.
+                Quod excepturi vel maxime dicta maiores eum? Illo optio eveniet quisquam in similique sapiente, commodi
+                aperiam dolor itaque, nemo harum, inventore nisi consequatur debitis neque deserunt assumenda. Velit,
+                minima ipsum.
+                Totam hic, tenetur fugit esse sequi quae quia rem mollitia iure laborum labore deserunt autem corporis
+                unde laudantium debitis a id eos corrupti distinctio earum recusandae. Odio deserunt culpa ad.
+                Qui consequatur ipsum inventore labore perspiciatis dignissimos aut neque laboriosam suscipit quod rerum
+                cumque atque reprehenderit a accusamus et assumenda laudantium repellat harum recusandae at esse,
+                nesciunt odio? Officiis, ipsa.
+                Repellat qui voluptate architecto omnis nobis cupiditate suscipit amet atque nesciunt similique delectus
+                maiores, explicabo corporis aspernatur, esse molestias voluptas beatae libero mollitia. Fuga, accusamus
+                libero. Hic illo esse quasi.
+            </p>
+        </div>
+    </section>
+
+
+
+
+    <!-- Swiper -->
+    <div class="swiper mySwiper">
+        <div class="swiper-wrapper">
+            <div class="swiper-slide">
+                <div class="card" style="width: 18rem;">
+                    <img src="./images/download (2).jpg" class="card-img-top" alt="...">
+                    <div class="card-body">
+                        <h5 class="card-title">Card title</h5>
+                        <p class="card-text">Some quick example text to build on the card title and make up the bulk of
+                            the
+                            card’s content.</p>
+                        <a href="#" class="btn btn-primary btn-lg">Watch now</a>
+                    </div>
+                </div>
+            </div>
+            <div class="swiper-slide">
+                <div class="card" style="width: 18rem;">
+                    <img src="./images/download (2).jpg" class="card-img-top" alt="...">
+                    <div class="card-body">
+                        <h5 class="card-title">Card title</h5>
+                        <p class="card-text">Some quick example text to build on the card title and make up the bulk of
+                            the
+                            card’s content.</p>
+                        <a href="#" class="btn btn-primary btn-lg">Watch now</a>
+                    </div>
+                </div>
+            </div>
+            <div class="swiper-slide">
+                <div class="card" style="width: 18rem;">
+                    <img src="./images/download (2).jpg" class="card-img-top" alt="...">
+                    <div class="card-body">
+                        <h5 class="card-title">Card title</h5>
+                        <p class="card-text">Some quick example text to build on the card title and make up the bulk of
+                            the
+                            card’s content.</p>
+                        <a href="#" class="btn btn-primary btn-lg">Watch now</a>
+                    </div>
+                </div>
+            </div>
+            <div class="swiper-slide">
+                <div class="card" style="width: 18rem;">
+                    <img src="./images/download (2).jpg" class="card-img-top" alt="...">
+                    <div class="card-body">
+                        <h5 class="card-title">Card title</h5>
+                        <p class="card-text">Some quick example text to build on the card title and make up the bulk of
+                            the
+                            card’s content.</p>
+                        <a href="#" class="btn btn-primary btn-lg">Watch now</a>
+                    </div>
+                </div>
+            </div>
+            <div class="swiper-slide">
+                <div class="card" style="width: 18rem;">
+                    <img src="./images/download (2).jpg" class="card-img-top" alt="...">
+                    <div class="card-body">
+                        <h5 class="card-title">Card title</h5>
+                        <p class="card-text">Some quick example text to build on the card title and make up the bulk of
+                            the
+                            card’s content.</p>
+                        <a href="#" class="btn btn-primary btn-lg">Watch now</a>
+                    </div>
+                </div>
+            </div>
+            <div class="swiper-slide">
+                <div class="card" style="width: 18rem;">
+                    <img src="./images/download (2).jpg" class="card-img-top" alt="...">
+                    <div class="card-body">
+                        <h5 class="card-title">Card title</h5>
+                        <p class="card-text">Some quick example text to build on the card title and make up the bulk of
+                            the
+                            card’s content.</p>
+                        <a href="#" class="btn btn-primary btn-lg">Watch now</a>
+                    </div>
+                </div>
+            </div>
+            <div class="swiper-slide">
+                <div class="card" style="width: 18rem;">
+                    <img src="./images/download (2).jpg" class="card-img-top" alt="...">
+                    <div class="card-body">
+                        <h5 class="card-title">Card title</h5>
+                        <p class="card-text">Some quick example text to build on the card title and make up the bulk of
+                            the
+                            card’s content.</p>
+                        <a href="#" class="btn btn-primary btn-lg">Watch now</a>
+                    </div>
+                </div>
+            </div>
+            <div class="swiper-slide">
+                <div class="card" style="width: 18rem;">
+                    <img src="./images/download (2).jpg" class="card-img-top" alt="...">
+                    <div class="card-body">
+                        <h5 class="card-title">Card title</h5>
+                        <p class="card-text">Some quick example text to build on the card title and make up the bulk of
+                            the
+                            card’s content.</p>
+                        <a href="#" class="btn btn-primary btn-lg">Watch now</a>
+                    </div>
+                </div>
+            </div>
+            <div class="swiper-slide">
+                <div class="card" style="width: 18rem;">
+                    <img src="./images/download (2).jpg" class="card-img-top" alt="...">
+                    <div class="card-body">
+                        <h5 class="card-title">Card title</h5>
+                        <p class="card-text">Some quick example text to build on the card title and make up the bulk of
+                            the
+                            card’s content.</p>
+                        <a href="#" class="btn btn-primary btn-lg">Watch now</a>
+                    </div>
+                </div>
+            </div>
+            <div class="swiper-slide">
+                <div class="card" style="width: 18rem;">
+                    <img src="./images/download (2).jpg" class="card-img-top" alt="...">
+                    <div class="card-body">
+                        <h5 class="card-title">Card title</h5>
+                        <p class="card-text">Some quick example text to build on the card title and make up the bulk of
+                            the
+                            card’s content.</p>
+                        <a href="#" class="btn btn-primary btn-lg">Watch now</a>
+                    </div>
+                </div>
+            </div>
+            <div class="swiper-slide">
+                <div class="card" style="width: 18rem;">
+                    <img src="./images/download (2).jpg" class="card-img-top" alt="...">
+                    <div class="card-body">
+                        <h5 class="card-title">Card title</h5>
+                        <p class="card-text">Some quick example text to build on the card title and make up the bulk of
+                            the
+                            card’s content.</p>
+                        <a href="#" class="btn btn-primary btn-lg">Watch now</a>
+                    </div>
+                </div>
+            </div>
+            <div class="swiper-slide">
+                <div class="card" style="width: 18rem;">
+                    <img src="./images/download (2).jpg" class="card-img-top" alt="...">
+                    <div class="card-body">
+                        <h5 class="card-title">Card title</h5>
+                        <p class="card-text">Some quick example text to build on the card title and make up the bulk of
+                            the
+                            card’s content.</p>
+                        <a href="#" class="btn btn-primary btn-lg">Watch now</a>
+                    </div>
+                </div>
+            </div>
+            <div class="swiper-slide">
+                <div class="card" style="width: 18rem;">
+                    <img src="./images/download (2).jpg" class="card-img-top" alt="...">
+                    <div class="card-body">
+                        <h5 class="card-title">Card title</h5>
+                        <p class="card-text">Some quick example text to build on the card title and make up the bulk of
+                            the
+                            card’s content.</p>
+                        <a href="#" class="btn btn-primary btn-lg">Watch now</a>
+                    </div>
+                </div>
+            </div>
+            <div class="swiper-slide">
+                <div class="card" style="width: 18rem;">
+                    <img src="./images/download (2).jpg" class="card-img-top" alt="...">
+                    <div class="card-body">
+                        <h5 class="card-title">Card title</h5>
+                        <p class="card-text">Some quick example text to build on the card title and make up the bulk of
+                            the
+                            card’s content.</p>
+                        <a href="#" class="btn btn-primary btn-lg">Watch now</a>
+                    </div>
+                </div>
+            </div>
+            <div class="swiper-slide">
+                <div class="card" style="width: 18rem;">
+                    <img src="./images/download (2).jpg" class="card-img-top" alt="...">
+                    <div class="card-body">
+                        <h5 class="card-title">Card title</h5>
+                        <p class="card-text">Some quick example text to build on the card title and make up the bulk of
+                            the
+                            card’s content.</p>
+                        <a href="#" class="btn btn-primary btn-lg">Watch now</a>
+                    </div>
+                </div>
+            </div>
+            <div class="swiper-slide">
+                <div class="card" style="width: 18rem;">
+                    <img src="./images/download (2).jpg" class="card-img-top" alt="...">
+                    <div class="card-body">
+                        <h5 class="card-title">Card title</h5>
+                        <p class="card-text">Some quick example text to build on the card title and make up the bulk of
+                            the
+                            card’s content.</p>
+                        <a href="#" class="btn btn-primary btn-lg">Watch now</a>
+                    </div>
+                </div>
+            </div>
+            <div class="swiper-slide">
+                <div class="card" style="width: 18rem;">
+                    <img src="./images/download (2).jpg" class="card-img-top" alt="...">
+                    <div class="card-body">
+                        <h5 class="card-title">Card title</h5>
+                        <p class="card-text">Some quick example text to build on the card title and make up the bulk of
+                            the
+                            card’s content.</p>
+                        <a href="#" class="btn btn-primary btn-lg">Watch now</a>
+                    </div>
+                </div>
+            </div>
+            <div class="swiper-slide">
+                <div class="card" style="width: 18rem;">
+                    <img src="./images/download (2).jpg" class="card-img-top" alt="...">
+                    <div class="card-body">
+                        <h5 class="card-title">Card title</h5>
+                        <p class="card-text">Some quick example text to build on the card title and make up the bulk of
+                            the
+                            card’s content.</p>
+                        <a href="#" class="btn btn-primary btn-lg">Watch now</a>
+                    </div>
+                </div>
+            </div>
+            <div class="swiper-slide">
+                <div class="card" style="width: 18rem;">
+                    <img src="./images/download (2).jpg" class="card-img-top" alt="...">
+                    <div class="card-body">
+                        <h5 class="card-title">Card title</h5>
+                        <p class="card-text">Some quick example text to build on the card title and make up the bulk of
+                            the
+                            card’s content.</p>
+                        <a href="#" class="btn btn-primary btn-lg">Watch now</a>
+                    </div>
+                </div>
+            </div>
+            <div class="swiper-slide">
+                <div class="card" style="width: 18rem;">
+                    <img src="./images/download (2).jpg" class="card-img-top" alt="...">
+                    <div class="card-body">
+                        <h5 class="card-title">Card title</h5>
+                        <p class="card-text">Some quick example text to build on the card title and make up the bulk of
+                            the
+                            card’s content.</p>
+                        <a href="#" class="btn btn-primary btn-lg">Watch now</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="swiper-pagination"></div>
+    </div>
+
+    <!-- Swiper JS -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+
+    <!-- Initialize Swiper -->
+    <script>
+        var swiper = new Swiper(".mySwiper", {
+            effect: "coverflow",
+            grabCursor: true,
+            centeredSlides: true,
+            slidesPerView: "auto",
+            autoplay: {
+                delay: 1500,
+                disableOnInteraction: false,
+            },
+            coverflowEffect: {
+                rotate: 50,
+                stretch: 0,
+                depth: 100,
+                modifier: 1,
+                slideShadows: true,
+            },
+            pagination: {
+                el: ".swiper-pagination",
+            },
+        });
+
+        const myCarousel = document.querySelector('#carouselExampleIndicators');
+        const carousel = new bootstrap.Carousel(myCarousel, {
+            interval: 2000,
+            ride: 'carousel',
+            pause: 'hover'
+        });
+    </script>
+
+    <section class="descripation">
+        <div>
+            <h1> Lorem ipsum dolor sit</h1>
+            <br>
+            <p>
+                &nbsp;&nbsp;&nbsp; Lorem ipsum dolor sit amet consectetur adipisicing elit. Facere saepe aliquid beatae
+                quis dolorem
+                architecto repudiandae praesentium dolore quam non, veritatis amet itaque, quo corrupti dignissimos
+                neque eos obcaecati? Eum?
+                Laboriosam exercitationem numquam eos dolor totam unde velit odio eaque nobis cupiditate neque, fugit
+                quidem placeat sint, architecto in, atque temporibus? Doloremque esse quasi vero blanditiis mollitia,
+                fuga voluptatibus velit.
+                Quod excepturi vel maxime dicta maiores eum? Illo optio eveniet quisquam in similique sapiente, commodi
+                aperiam dolor itaque, nemo harum, inventore nisi consequatur debitis neque deserunt assumenda. Velit,
+                minima ipsum.
+                Totam hic, tenetur fugit esse sequi quae quia rem mollitia iure laborum labore deserunt autem corporis
+                unde laudantium debitis a id eos corrupti distinctio earum recusandae. Odio deserunt culpa ad.
+                Qui consequatur ipsum inventore labore perspiciatis dignissimos aut neque laboriosam suscipit quod rerum
+                cumque atque reprehenderit a accusamus et assumenda laudantium repellat harum recusandae at esse,
+                nesciunt odio? Officiis, ipsa.
+                Repellat qui voluptate architecto omnis nobis cupiditate suscipit amet atque nesciunt similique delectus
+                maiores, explicabo corporis aspernatur, esse molestias voluptas beatae libero mollitia. Fuga, accusamus
+                libero. Hic illo esse quasi.
+            </p>
+        </div>
+    </section>
+
+    <footer>
+        <div>
+            <p>
+                &copy; - Mohammed Mohsen Alashwal
+            </p>
+        </div>
+    </footer>
+
+</body>
+
+</html>
